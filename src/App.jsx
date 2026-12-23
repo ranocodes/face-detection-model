@@ -3,6 +3,8 @@ import heroImg from "./assets/hero.png";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "./assets/vite.svg";
 import * as tf from "@tensorflow/tfjs";
+import Webcam from "react-webcam";
+import { useRef } from "react";
 import * as facemesh from "@tensorflow-models/facemesh";
 import "./App.css";
 
